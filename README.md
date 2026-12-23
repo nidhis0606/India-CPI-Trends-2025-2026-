@@ -1,7 +1,7 @@
 # India-CPI-Trends-2025-2026
 Analysis of India’s CPI trends (Rural, Urban, Combined) from Jan 2025 to Sep 2026 and state-wise inflation comparison using MoSPI data
 ## **Prepared by:** Nidhi Susan Sunu
-## **Source:** Ministry of Statistics and Programme Implementation (MoSPI) - CPI (Rural, Urban, Combined) & State-wise Inflation Rates.
+## **Data Source:** Ministry of Statistics and Programme Implementation (MoSPI) - CPI (Rural, Urban, Combined) & State-wise Inflation Rates.
 ## **Time Period:** January 2025 – September 2026
 ## **Report Summary**
 Between January 2025 and September 2026, India’s CPI increased from Jan 2025 101.67 to 109.49. Rural CPI recorded the sharp rise reaching 110.0 against 108.6 for Urban CPI while September 2026 state-level inflation ranged from 2.85% in Mizoram to 6.86% in Puducherry.
