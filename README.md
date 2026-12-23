@@ -1,4 +1,4 @@
-# India-CPI-Trends-2025-2026-
+# India-CPI-Trends-2025-2026
 Analysis of India’s CPI trends (Rural, Urban, Combined) from Jan 2025 to Sep 2026 and state-wise inflation comparison using MoSPI data
 ## **Prepared by:** Nidhi Susan Sunu
 ## **Source:** Ministry of Statistics and Programme Implementation (MoSPI) - CPI (Rural, Urban, Combined) & State-wise Inflation Rates.
