@@ -1,10 +1,12 @@
 # India-CPI-Trends-2025-2026
 Analysis of India’s CPI trends (Rural, Urban, Combined) from Jan 2025 to Sep 2026 and state-wise inflation comparison using MoSPI data
-## **Prepared by:** Nidhi Susan Sunu
+## Prepared by: Nidhi Susan Sunu
 ## **Data Source:** Ministry of Statistics and Programme Implementation (MoSPI) - CPI (Rural, Urban, Combined) & State-wise Inflation Rates.
 ## **Time Period:** January 2025 – September 2026
+## **Tools**:
+Microsoft Excel data cleaning, MOM calculations, tables, line & bar charts
 ## **Report Summary**
-Between January 2025 and September 2026, India’s CPI increased from Jan 2025 101.67 to 109.49. Rural CPI recorded a sharp rise, reaching 110.0 against 108.6 for Urban CPI while September 2026 state-level inflation ranged from 2.85% in Mizoram to 6.86% in Puducherry.
+Between January 2025 and September 2026, India’s CPI increased from Jan 2025 101.67 to 109.49. Rural CPI recorded a sharp rise, reaching 110.0, against 108.6 for Urban CPI, while September 2026 state-level inflation ranged from 2.85% in Mizoram to 6.86% in Puducherry.
 ## **Objectives**
 To analyze India’s General CPI  trend across Rural, Urban, and Combined sectors from January 2025 to September 2026, and compare state-level inflation rates as of September 2026.
 ## **Monthly CPI Trends (Rural vs. Urban vs. Combined)**
@@ -44,3 +46,9 @@ The top five states and UTs are narrow between 6.64% and 6.86% (Puducherry, Tami
 
 ## **Conclusion**
 In conclusion, India’s CPI increased gradually in 2025 before picking up pace from February 2026, with Rural prices staying higher than Urban by September 2026. At the state level, the 4.01 percentage gap between Puducherry and Mizoram shows that inflation isn't felt the same way everywhere in the country. 
+
+## Limitations
+ - **Data revisions:** MoSPI CPI figures (especially recent months) may be subject to subsequent revisions.
+ - **State vs. UT coverage:** State-level comparisons include Union Territories (e.g., Puducherry, NCT of Delhi), not strictly states alone.
+ - **Descriptive scope:** References to food prices, transport costs, taxes, and demand are economic interpretations; item-level weights and econometric/causal models were not tested here.
+ - **Chart scaling:** Because the CPI series move closely together, wide axis scaling can make subtle differences appear smaller at a glance.
