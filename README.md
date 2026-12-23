@@ -44,7 +44,7 @@ Mid Shift (Jul–Dec 2025): Rural and Combined turned slightly above Urban.
 The top five states and UTs are narrow between 6.64% and 6.86% (Puducherry, Tamil Nadu, Odisha, Madhya Pradesh, and Telangana) while the bottom five are much more scattered, from Mizoram 2.85%  to Arunachal Pradesh 3.70% because factors like food prices, transport costs, local taxes, and differences in demand explain why inflation was higher in several southern regions and central states compared to Delhi and a few North-Eastern states.
 
 
-## **Conclusion**
+## Conclusion
 In conclusion, India’s CPI increased gradually in 2025 before picking up pace from February 2026, with Rural prices staying higher than Urban by September 2026. At the state level, the 4.01 percentage gap between Puducherry and Mizoram shows that inflation isn't felt the same way everywhere in the country. 
 
 ## Limitations
@@ -52,3 +52,7 @@ In conclusion, India’s CPI increased gradually in 2025 before picking up pace 
  - **State vs. UT coverage:** State-level comparisons include Union Territories (e.g., Puducherry, NCT of Delhi), not strictly states alone.
  - **Descriptive scope:** References to food prices, transport costs, taxes, and demand are economic interpretations; item-level weights and econometric/causal models were not tested here.
  - **Chart scaling:** Because the CPI series move closely together, wide axis scaling can make subtle differences appear smaller at a glance.
+
+## Data & Files
+- **Raw Data:** `Raw_Data.xlsx` (Source: MoSPI)
+- **Cleaned Workbook:** `Cleaned_Data.xlsx` (includes cleaned data, calculations, and charts)
